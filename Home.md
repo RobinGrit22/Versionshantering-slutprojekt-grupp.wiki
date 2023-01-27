@@ -26,7 +26,7 @@ Search funktion.
     onlyOnce: true
   });
 
-
+----JS
 //Search functions, display in a container and show the total hits of matching word
 onValue(ref(database, '/posts/'), (snapshot) => {
   const searchInput = document.querySelector('#search-input');
