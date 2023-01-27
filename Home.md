@@ -6,5 +6,5 @@ Search funktion.
 https://github.com/Kolegaaa
 Ljud funktion
 
-annasundbergg
+https://github.com/annasundbergg)
 Counter funktion
