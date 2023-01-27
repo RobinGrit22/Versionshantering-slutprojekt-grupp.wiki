@@ -13,6 +13,8 @@ Detta projekt är en meddelandebrädapplikation som byggs med HTML, CSS, JavaScr
 ## Funktioner
 1. Användare kan skicka ett nytt meddelande
 2. Användare kan visa alla meddelanden i en trådliknande format
+3. Användaren kan söka på inlägg
+4. Animinationer
 
 ##Setup
 1. Forka repot och klona det lokalt.
