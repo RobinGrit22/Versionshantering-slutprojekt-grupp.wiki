@@ -9,12 +9,14 @@ Detta projekt är en meddelandebrädapplikation som byggs med HTML, CSS, JavaScr
 2. CSS: Används för att styla webbplatsen
 3. JavaScript: Används för att lägga till interaktivitet och dynamisk funktionalitet till webbplatsen
 4. jQuery: Används för att förenkla användningen av JavaScript på webbplatsen
+5. Firebase: Används till backend
 
 ## Funktioner
 1. Användare kan skicka ett nytt meddelande
 2. Användare kan visa alla meddelanden i en trådliknande format
 3. Användaren kan söka på inlägg
 4. Animinationer
+
 
 ##Setup
 1. Forka repot och klona det lokalt.
