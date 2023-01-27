@@ -76,7 +76,7 @@ onValue(ref(database, '/posts/'), (snapshot) => {
 https://github.com/Kolegaaa
 Ljud funktion
 
-``` diff 
+``` diff  
 -----JS
 @@ -1,8 +1,10 @@
 // Hide-show messagePostContainer
@@ -99,7 +99,7 @@ $('#send').click ( () => {
 https://github.com/annasundbergg)
 Counter funktion
 
-```diff
+``` diff 
 ----HTML
 @@ -55,6 +55,7 @@ <h4>Start a new message</h4>
         <input type="text" id="name-input" name="name" />
