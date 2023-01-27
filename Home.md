@@ -96,11 +96,13 @@ $('#send').click ( () => {
     audio.play();
 })
 
-https://github.com/annasundbergg)
+https://github.com/annasundbergg
 Counter funktion
 
 ``` diff 
+
 ----HTML
+
 @@ -55,6 +55,7 @@ <h4>Start a new message</h4>
         <input type="text" id="name-input" name="name" />
         <label for="message">Message</label>
