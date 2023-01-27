@@ -3,7 +3,9 @@ Credits
 https://github.com/Felwo
 Search funktion.
 
-``` diff HTML
+``` diff 
+-----HTML
+
 <title>Slutprojekt VS</title>
   </head>
   <body>
