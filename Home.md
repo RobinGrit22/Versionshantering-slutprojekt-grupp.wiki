@@ -76,5 +76,62 @@ onValue(ref(database, '/posts/'), (snapshot) => {
 https://github.com/Kolegaaa
 Ljud funktion
 
+``` diff 
+-----JS
+@@ -1,8 +1,10 @@
+// Hide-show messagePostContainer
+const audio = new Audio("https://www.fesliyanstudios.com/play-mp3/779");
+
+$('#messagePopUpBtn').click(() => {
+    $('.messagePostContainer').removeClass('inactive');
+    $('.messagePostContainer').addClass('active');
+    audio.play();
+})
+
+$('#back').click( () => {
+@@ -13,4 +15,5 @@ $('#back').click( () => {
+$('#send').click ( () => {
+    $('.messagePostContainer').removeClass('active');
+    $('.messagePostContainer').addClass('inactive');
+    audio.play();
+})
+
 https://github.com/annasundbergg)
 Counter funktion
+
+```diff
+----HTML
+@@ -55,6 +55,7 @@ <h4>Start a new message</h4>
+        <input type="text" id="name-input" name="name" />
+        <label for="message">Message</label>
+        <textarea id="message-input" name="message"></textarea>
+        <div id="counter"></div>
+        <button id="send" type="submit">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v4c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2v-4M17 8l-5-5-5 5M12 4.2v10.3"/></svg>
+          <h4>Send</h4>
+  20  
+[firebase/js/script.js](https://github.com/RobinGrit22/Versionshantering-slutprojekt-grupp/commit/27b31114f032d121d8803183de076139af5e2400#diff-194fa9be748f0705e9cf635446d9882f1f6a5ae313f8536bb65726e5612f155f)
+@@ -55,4 +55,24 @@ let garfAnimation = anime({
+  }
+
+
+----JS
+// Showing characters remaining
+const messageInput = document.getElementById("message-input");
+const counter = document.getElementById("counter");
+
+counter.innerHTML = "Characters remaining: 500";
+
+messageInput.addEventListener("input", function () {
+    // Get the message length
+    let messageLength = messageInput.value.length;
+
+    // Update the counter
+    counter.innerHTML = "Characters remaining: " + (500 - messageLength);
+
+    // Check if the message length is greater than the limit
+    if (messageLength > 500) {
+        messageInput.value = messageInput.value.substring(0, 500);
+        counter.innerHTML = "Characters remaining: 0";
+    }
+});
